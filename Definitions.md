@@ -5,7 +5,7 @@ Not all managed lanes are toll lanes, has certain restrictions based on time of 
 The use of unused capacity within one or more managed (typ. carpool) lanes via a tolling mechanism (static or dynamically priced).
 
 ### dynamic tolling
-Variable-rate toll, depending on time of day, how much traffic is flowing through the corridor, vehicle type dependent, or other conditions. Can occur on freeways, bridges, express lanes, though typically found in express lanes.
+Variable toll, depending on time of day, how much traffic is flowing through the corridor, vehicle type dependent, or other conditions. Can occur on freeways, bridges, express lanes, though typically found in express lanes.
 
 ### static tolling
 One fixed rate to travel the corridor. Can occur on freeways, bridges, express lanes.
