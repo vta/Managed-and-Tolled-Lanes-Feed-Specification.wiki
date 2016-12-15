@@ -22,3 +22,8 @@ A segment is a larger part of the toll road, composed of multiple zones. Billing
 ### corridor
 Used to describe the entire length of the toll road.
 
+### SOV
+Single Occupancy Vehicle, typically a car with a driver.
+
+### HOV
+High Occupancy Vehicle, can be a car with a driver and one or more passengers, a motorcycle, or bus.
