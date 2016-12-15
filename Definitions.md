@@ -1,3 +1,5 @@
+### managed lane
+Not all managed lanes are toll lanes, has certain restrictions based on time of day, could be toll, bus only, carpool, or other lane designed to control traffic flow.
 
 ### dynamic tolling
 Variable-rate toll, depending on time of day, how much traffic is flowing through the corridor, vehicle type dependent, or other conditions. Can occur on freeways, bridges, express lanes, though typically found in express lanes.
