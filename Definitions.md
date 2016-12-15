@@ -2,7 +2,7 @@
 Not all managed lanes are toll lanes, has certain restrictions based on time of day, could be toll, bus only, carpool, or other lane designed to control traffic flow.
 
 ### express lane
-The use of unused capacity within a managed (typ. carpool) lane via a tolling mechanism (static or dynamically priced).
+The use of unused capacity within one or more managed (typ. carpool) lanes via a tolling mechanism (static or dynamically priced).
 
 ### dynamic tolling
 Variable-rate toll, depending on time of day, how much traffic is flowing through the corridor, vehicle type dependent, or other conditions. Can occur on freeways, bridges, express lanes, though typically found in express lanes.
