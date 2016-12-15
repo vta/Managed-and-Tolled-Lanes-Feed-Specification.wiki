@@ -1,0 +1,16 @@
+
+### dynamic tolling
+Variable-rate toll, depending on time of day, how much traffic is flowing through the corridor, vehicle type dependent, or other conditions. Can occur on freeways, bridges, express lanes, though typically found in express lanes.
+
+### static tolling
+One fixed rate to travel the corridor. Can occur on freeways, bridges, express lanes.
+
+### zone
+A zone is the smallest unit to describe a section of a toll road. Multiple zones make up one segment. Each zone pricing will be set by the traffic in that zone, price in that zone defines the price paid to travel the segment.
+
+### segment
+A segment is a larger part of the toll road, composed of multiple zones. Billing happens per segment.
+
+### corridor
+Used to describe the entire length of the toll road.
+
