@@ -1,7 +1,3 @@
-three or four main use cases for the use of toll lanes.
-
-
-Examples:
 
 A bridge with a fixed toll rate, depending on type of vehicle (SOV, HOV, number of axles). The bridge is managed by an agency and might report how traffic is flowing across the bridge.
 
